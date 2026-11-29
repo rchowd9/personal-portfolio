@@ -68,7 +68,8 @@ import {
   FaTable,
   FaPython,
   FaChartBar,
-  FaNetworkWired
+  FaNetworkWired,
+  FaPaintBrush,
 } from "react-icons/fa";
 
 const skillCategories = [
