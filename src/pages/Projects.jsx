@@ -93,7 +93,7 @@ export default function Projects() {
     {
       title: "VesperaHub",
       description:
-        "A chat application.",
+        "A real-time messaging system where users can communicate through a client-server model.",
       tech: ["C#", "ASP.NET", "SignalR", "HTML", "CSS", "JavaScript"],
       repoUrl: "https://github.com/rchowd9/VesperaHub", 
     },
