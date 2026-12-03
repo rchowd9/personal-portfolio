@@ -1,4 +1,5 @@
 import React from "react";
+import { FaArrowUpRightFromSquare, FaCodeBranch } from "react-icons/fa6";
 
 export default function ProjectCard({
   title,
@@ -8,11 +9,16 @@ export default function ProjectCard({
   repoUrl,
   link,
   featured = false,
+  index,
 }) {
   const projectLink = liveUrl || link;
 
   return (
-    <article className="project-card">
+    <article className={`project-card ${featured ? "project-card--featured" : ""}`}>
+      <div className="project-card__topline" aria-hidden="true">
+        <span>{String(index).padStart(2, "0")}</span>
+        <span className="project-card__line" />
+      </div>
       <div className="project-card__content">
         {featured ? <span className="project-card__eyebrow">Featured project</span> : null}
         <h3>{title}</h3>
@@ -35,6 +41,7 @@ export default function ProjectCard({
             className="project-link project-link--secondary"
           >
             Repository
+            <FaCodeBranch aria-hidden="true" />
           </a>
         ) : null}
         {projectLink ? (
@@ -45,6 +52,7 @@ export default function ProjectCard({
             className="project-link project-link--primary"
           >
             Live Demo
+            <FaArrowUpRightFromSquare aria-hidden="true" />
           </a>
         ) : null}
       </div>

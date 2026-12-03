@@ -103,7 +103,18 @@ export default function Projects() {
   const [activeTech, setActiveTech] = useState("All");
 
   const technologies = useMemo(
-    () => ["All", ...new Set(projects.flatMap((project) => project.tech))],
+    () => [
+      "All",
+      "React",
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "C++",
+      "C#",
+      "Django",
+      "FastAPI",
+      "Docker",
+    ],
     [projects]
   );
 
@@ -128,9 +139,23 @@ export default function Projects() {
         <p className="section-kicker">Selected work</p>
         <h2>Projects</h2>
         <p className="section-description">
-          These projects reflect my focus on practical product building, thoughtful UX,
-          and reliable delivery experiences.
+          A collection of product builds spanning full-stack engineering, data,
+          developer tooling, and hands-on hardware concepts.
         </p>
+        <div className="project-stats" aria-label="Portfolio highlights">
+          <div>
+            <strong>{projects.length}</strong>
+            <span>Projects</span>
+          </div>
+          <div>
+            <strong>{projects.filter((project) => project.featured).length}</strong>
+            <span>Featured</span>
+          </div>
+          <div>
+            <strong>{projects.filter((project) => project.liveUrl).length}</strong>
+            <span>Live demos</span>
+          </div>
+        </div>
       </div>
 
       <div className="projects-toolbar" aria-label="Filter projects">
@@ -140,7 +165,7 @@ export default function Projects() {
             type="search"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Try React, cloud, or game"
+            placeholder="Try React, Python, or AI"
           />
         </label>
         <div className="project-filter-group" aria-label="Filter by technology">
@@ -164,8 +189,12 @@ export default function Projects() {
 
       {filteredProjects.length ? (
         <div className="projects-grid">
-          {filteredProjects.map((project) => (
-            <ProjectCard key={project.title} {...project} />
+          {filteredProjects.map((project, index) => (
+            <ProjectCard
+              key={project.title}
+              {...project}
+              index={index + 1}
+            />
           ))}
         </div>
       ) : (
