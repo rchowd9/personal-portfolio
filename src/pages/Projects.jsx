@@ -103,18 +103,7 @@ export default function Projects() {
   const [activeTech, setActiveTech] = useState("All");
 
   const technologies = useMemo(
-    () => [
-      "All",
-      "React",
-      "Python",
-      "TypeScript",
-      "JavaScript",
-      "C++",
-      "C#",
-      "Django",
-      "FastAPI",
-      "Docker",
-    ],
+    () => ["All", ...new Set(projects.flatMap((project) => project.tech))],
     [projects]
   );
 
