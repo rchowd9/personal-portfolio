@@ -94,7 +94,7 @@ export default function Projects() {
       title: "Obesity Classification Project",
       description:
         "Final project for my CS 4600: Machine Learning class.",
-      tech: ["Python", "Scikit-learn","matplotlib", "seaborn", "lightgbm"], 
+      tech: ["Python", "Scikit-learn","matplotlib", "seaborn", "lightgbm", "XGboost"], 
       repoUrl: "https://github.com/rchowd9/NetSight", 
     },
 
