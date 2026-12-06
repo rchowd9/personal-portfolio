@@ -91,19 +91,19 @@ export default function Projects() {
     },
 
     {
-      title: "Obesity Classification Project",
-      description:
-        "Final project for my CS 4600: Machine Learning class.",
-      tech: ["Python", "Scikit-learn","Matplotlib", "Seaborn", "LightGBM", "XGBoost", "NumPy", "Pandas", "Imblearn"], 
-      repoUrl: "https://github.com/rchowd9/NetSight", 
-    },
-
-    {
       title: "VesperaHub",
       description:
         "A real-time messaging system where users can communicate through a client-server model.",
       tech: ["C#", "ASP.NET", "SignalR", "HTML", "CSS", "JavaScript"],
       repoUrl: "https://github.com/rchowd9/VesperaHub", 
+    },
+
+    {
+      title: "Obesity Classification Project",
+      description:
+        "Final project for my CS 4600: Machine Learning class.",
+      tech: ["Python", "Scikit-learn","Matplotlib", "Seaborn", "LightGBM", "XGBoost", "NumPy", "Pandas", "Imblearn"], 
+      repoUrl: "https://github.com/rchowd9/NetSight", 
     },
   ];    
 
