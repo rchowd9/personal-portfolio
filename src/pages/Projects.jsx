@@ -93,7 +93,7 @@ export default function Projects() {
     {
       title: "Obesity Classification Project",
       description:
-        "A real-time network traffic analysis platform that captures, monitors, and visualizes network activity. Features protocol classification, packet analytics, traffic monitoring dashboards, and machine learning-powered anomaly detection for identifying suspicious network behavior.",
+        "Final project for my CS 4600: Machine Learning class.",
       tech: ["Python", "Scapy","FastAPI","Scikit-learn","React","Recharts","Vite"],
       liveUrl: "https://net-sight-five.vercel.app/", 
       repoUrl: "https://github.com/rchowd9/NetSight", 
