@@ -94,8 +94,7 @@ export default function Projects() {
       title: "Obesity Classification Project",
       description:
         "Final project for my CS 4600: Machine Learning class.",
-      tech: ["Python", "Scikit-learn"],
-      liveUrl: "https://net-sight-five.vercel.app/", 
+      tech: ["Python", "Scikit-learn"], 
       repoUrl: "https://github.com/rchowd9/NetSight", 
     },
 
