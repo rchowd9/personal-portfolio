@@ -20,7 +20,7 @@ export default function Activities() {
 
     {
       role: "Volunteer",
-      organization: "Theodore Roosevelt",
+      organization: "Theodore Roosevelt Sanctuary",
       period: "Sep 2023 – Present",
       description: "Participated in weekly algorithmic problem-solving sessions with 10+ peers.",
       icon: <FaCode />,
