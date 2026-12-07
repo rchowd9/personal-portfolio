@@ -22,7 +22,7 @@ export default function Activities() {
       role: "Volunteer",
       organization: "Theodore Roosevelt Sanctuary & Audobon Center",
       period: "Sep 2023 – Present",
-      description: "Participated in weekly algorithmic problem-solving sessions with 10+ peers.",
+      description: "",
       icon: <FaCode />,
     },
   ];
