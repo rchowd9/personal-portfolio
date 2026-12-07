@@ -22,7 +22,7 @@ export default function Activities() {
       role: "Volunteer",
       organization: "Theodore Roosevelt Sanctuary & Audobon Center",
       period: "April 2025",
-      description: "",
+      description: "Built and installed bird houses, supporting wildlife conservation",
       icon: <FaCode />,
     },
   ];
