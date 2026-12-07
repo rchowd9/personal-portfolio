@@ -17,6 +17,14 @@ export default function Activities() {
       description: "Participated in weekly algorithmic problem-solving sessions with 10+ peers.",
       icon: <FaCode />,
     },
+
+    {
+      role: "Member",
+      organization: "Coding Club",
+      period: "Sep 2023 – Present",
+      description: "Participated in weekly algorithmic problem-solving sessions with 10+ peers.",
+      icon: <FaCode />,
+    },
   ];
 
   return (
