@@ -19,7 +19,7 @@ export default function Activities() {
     },
 
     {
-      role: "Member",
+      role: "Volunteer",
       organization: "Coding Club",
       period: "Sep 2023 – Present",
       description: "Participated in weekly algorithmic problem-solving sessions with 10+ peers.",
