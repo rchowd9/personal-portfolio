@@ -21,7 +21,7 @@ export default function Activities() {
     {
       role: "Volunteer",
       organization: "Theodore Roosevelt Sanctuary & Audobon Center",
-      period: "Sep 2023 – Present",
+      period: "April 2025",
       description: "",
       icon: <FaCode />,
     },
