@@ -22,7 +22,7 @@ export default function Activities() {
       role: "Volunteer",
       organization: "Theodore Roosevelt Sanctuary & Audobon Center",
       period: "April 2025",
-      description: "Built and installed bird houses, supporting wildlife conservation, Plucked out invasive plant species to support the ecosystem, Conducted trail maintenance to ensure a safe pathway for all visitors, ",
+      description: "Built and installed bird houses, supporting wildlife conservation, Plucked out invasive plant species to support the ecosystem, Conducted trail maintenance to ensure a safe pathway for all visitors, Took part in Earth Day activities by applying mulch to planting beds",
       icon: <FaCode />,
     },
   ];
