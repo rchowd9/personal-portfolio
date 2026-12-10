@@ -1,5 +1,5 @@
 import React from "react";
-import { FaLaptopCode, FaCode, FaCalendarAlt, FaUsers } from "react-icons/fa";
+import { FaLaptopCode, FaCode, FaCalendarAlt, FaLeaf } from "react-icons/fa";
 
 export default function Activities() {
   const activities = [
@@ -20,10 +20,15 @@ export default function Activities() {
 
     {
       role: "Volunteer",
-      organization: "Theodore Roosevelt Sanctuary & Audobon Center",
+      organization: "Theodore Roosevelt Sanctuary & Audubon Center",
       period: "April 2025",
-      description: "Built and installed bird houses, supporting wildlife conservation, Plucked out invasive plant species to support the ecosystem, Conducted trail maintenance to ensure a safe pathway for all visitors, Took part in Earth Day activities by applying mulch to planting beds",
-      icon: <FaCode />,
+      highlights: [
+        "Built and installed bird houses to support wildlife conservation.",
+        "Removed invasive plant species to support the ecosystem.",
+        "Conducted trail maintenance to ensure a safe pathway for all visitors.",
+        "Participated in Earth Day activities by applying mulch to planting beds.",
+      ],
+      icon: <FaLeaf />,
     },
   ];
 
@@ -52,7 +57,15 @@ export default function Activities() {
               <FaCalendarAlt size={12} color="#38bdf8" /> {item.period}
             </div>
 
-            <p className="activity-desc">{item.description}</p>
+            {item.highlights ? (
+              <ul className="activity-desc activity-bullets">
+                {item.highlights.map((highlight) => (
+                  <li key={highlight}>{highlight}</li>
+                ))}
+              </ul>
+            ) : (
+              <p className="activity-desc">{item.description}</p>
+            )}
           </div>
         ))}
       </div>
