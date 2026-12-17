@@ -6,7 +6,7 @@ My personal portfolio website, built with React and Vite. The site showcases pro
 
 ## Overview
 
-The portfolio is designed as a responsive, accessible personal website for a full-stack developer and computer science student. It includes:
+The portfolio is designed as a responsive, accessible personal website. It includes:
 
 - A welcome page with a professional summary, resume download, and social links
 - About, experience, education, and activities pages
