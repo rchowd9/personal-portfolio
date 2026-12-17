@@ -41,11 +41,6 @@ import {
   SiTensorflow,
   SiFlask,
   SiDjango,
-  SiPandas,
-  SiNumpy,
-  SiScikitlearn,
-  SiFastapi,
-  SiPlotly,
 
 } from "react-icons/si";
 
@@ -66,9 +61,6 @@ import {
   FaLaptopCode,
   FaHashtag,
   FaTable,
-  FaPython,
-  FaChartBar,
-  FaNetworkWired,
   FaPaintBrush,
 } from "react-icons/fa";
 
@@ -87,20 +79,6 @@ const skillCategories = [
       { name: "CSS", icon: <SiCss color="#2965f1" /> },
       { name: "PHP", icon: <SiPhp color="#777bb4" /> },
       { name: "Go", icon: <SiGo color="#00add8" /> },
-    ],
-  },
-
-  {
-    category: "Python Libraries & Frameworks",
-    icon: <FaPython />,
-    skills: [
-      { name: "Scikit-learn", icon: <SiScikitlearn color="#F7931E" /> },
-      { name: "Pandas", icon: <SiPandas color="#150458" /> },
-      { name: "Seaborn", icon: <FaChartBar color="#4c72b0" /> },
-      { name: "NumPy", icon: <SiNumpy color="#013243" /> },
-      { name: "Scapy", icon: <FaNetworkWired color="#0ea5e9" /> },
-      { name: "FastAPI", icon: <SiFastapi color="#009688" /> },
-      { name: "Matplotlib", icon: <FaChartBar color="#11557c" /> },
     ],
   },
   {
