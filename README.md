@@ -1,6 +1,6 @@
 # Riasat Chowdhury Portfolio
 
-Personal portfolio website for Riasat Chowdhury, built with React and Vite. The site showcases projects, technical skills, certifications, experience, education, activities, and contact information.
+My personal portfolio website, built with React and Vite. The site showcases projects, technical skills, certifications, experience, education, activities, and contact information.
 
 **Live site:** https://rchowd9.github.io/personal-portfolio/
 
