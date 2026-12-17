@@ -115,18 +115,6 @@ The project includes a `vercel.json` file that routes all application requests b
 
 The `deploy` script builds the site and publishes `dist` to the `gh-pages` branch using `gh-pages`.
 
-## Customization
-
-To personalize this portfolio:
-
-1. Update the brand name and content in the page files inside `src/pages`.
-2. Change profile details and social links in `src/pages/Home.jsx`.
-3. Update the project list in `src/pages/Projects.jsx`.
-4. Update skill categories and certifications in `src/pages/Skills.jsx`.
-5. Adjust theme styling in `src/index.css`.
-6. Replace the resume file in `public/Riasat_Chowdhury_Resume.pdf`.
-7. Replace the profile image in `public/profile.jpg`.
-
 ## Notes
 
 - The app uses `HashRouter`, which allows static hosts to serve the portfolio without server-side route configuration.
