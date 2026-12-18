@@ -10,7 +10,7 @@ export default function Experience() {
       duration: "Oct 2026 - Present",
       location: "Hicksville, NY",
       achievements: [
-        "Execute functional and regression tests across live SaaS workflows, translating user stories and acceptance criteria into clear, repeatable test cases.",
+        "Turn user stories and acceptance criteria into repeatable test cases; run functional, exploratory, and regression checks across live SaaS and B2B flows.",
         "Identify and document defects with reproduction steps, expected versus actual behavior, and supporting evidence; validate fixes with engineering and product teams.",
        "Participate in Agile/Scrum delivery and use GitHub, browser developer tools, and AI-assisted techniques to improve testing coverage and efficiency.",
       ],
