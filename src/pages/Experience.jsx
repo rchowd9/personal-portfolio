@@ -11,7 +11,7 @@ export default function Experience() {
       location: "Hicksville, NY",
       achievements: [
         "Turn user stories and acceptance criteria into repeatable test cases; run functional, exploratory, and regression checks across live SaaS and B2B flows.",
-        "Identify and document defects with reproduction steps, expected versus actual behavior, and supporting evidence; validate fixes with engineering and product teams.",
+        "Log defects in ClickUp with reproduction steps and evidence; verify bug fixes across sprint releases to prevent regressions.",
        "Participate in Agile/Scrum delivery and use GitHub, browser developer tools, and AI-assisted techniques to improve testing coverage and efficiency.",
       ],
     },
