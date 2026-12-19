@@ -49,7 +49,6 @@ const games = [
     description:
       "Timeline of the Megaman franchise.",
     tech: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "https://w101deck-web.vercel.app/",
     repoUrl: "https://github.com/rchowd9/W101Deck",
   },
 ];
