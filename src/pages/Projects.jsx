@@ -103,7 +103,7 @@ export default function Projects() {
       description:
         "Final project for my CS 4600: Machine Learning class.",
       tech: ["Python", "Scikit-learn","Matplotlib", "Seaborn", "LightGBM", "XGBoost", "NumPy", "Pandas", "Imblearn"], 
-      repoUrl: "https://github.com/rchowd9/NetSight", 
+      repoUrl: "https://github.com/rchowd9/Obesity_Classification", 
     },
   ];    
 
