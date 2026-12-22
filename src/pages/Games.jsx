@@ -48,7 +48,7 @@ const games = [
     title: "MegamanHistory",
     description:
       "Timeline of the Megaman franchise.",
-    tech: ["HTML", "CSS", "JavaScript"],
+    tech: ["HTML", "CSS", "JavaScript", "Web Audio API"],
     liveUrl: "https://rchowd9.github.io/MegamanHistory/",
     repoUrl: "https://github.com/rchowd9/MegamanHistory",
   },
