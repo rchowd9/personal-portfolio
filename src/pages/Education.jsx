@@ -2,7 +2,7 @@ import React from "react";
 import { FaGraduationCap, FaAward, FaBookOpen } from "react-icons/fa";
 
 export default function Education() {
-  const deansListTerms = ["Fall 2023", "Fall 2024", "Spring 2025", "Fall 2025"];
+  const deansListTerms = ["Fall 2023", "Fall 2024", "Spring 2025", "Fall 2025", "Fall 2026"];
   
   const coursework = [
     "Data Structures & Algorithms",
