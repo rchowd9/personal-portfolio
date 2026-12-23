@@ -45,7 +45,7 @@ export default function Education() {
         <div className="edu-stats">
           <div className="stat-badge gpa">
             <span className="stat-label">GPA</span>
-            <span className="stat-value">3.76 / 4.0</span>
+            <span className="stat-value">3.74 / 4.0</span>
           </div>
 
           <div className="deans-list-container">
