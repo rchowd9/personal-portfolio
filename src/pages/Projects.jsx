@@ -67,7 +67,7 @@ export default function Projects() {
       title: "AlgoViz",
       description:
         "An interactive web application for visualizing sorting, pathfinding, and graph traversal algorithms in real time with step-by-step execution controls.",
-      tech: ["Python", "TensorFlow", "Flask"],
+      tech: ["Python", "TensorFlow", "Flask", "Scikit-learn"],
       liveUrl: "https://algoviz-xkgtezddvb3m8nxjcqbwep.streamlit.app/", 
       repoUrl: "https://github.com/rchowd9/AlgoViz", 
     },
