@@ -147,6 +147,7 @@ const skillCategories = [
       { name: "XAMPP", icon: <SiXampp color="#fb7a24" /> },
       { name: "Railway", icon: <SiRailway color="#0b0d0e" /> },
       { name: "Vercel", icon: <SiVercel color="#000000" /> },
+      { name: "Netlify", icon: <SiNetlify color="#00C7B7" /> },
     ],
   },
 ];
