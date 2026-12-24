@@ -105,6 +105,15 @@ export default function Projects() {
       tech: ["Python", "Scikit-learn","Matplotlib", "Seaborn", "LightGBM", "XGBoost", "NumPy", "Pandas", "Imblearn"], 
       repoUrl: "https://github.com/rchowd9/Obesity_Classification", 
     },
+
+    {
+      title: "ChunkLock",
+      description:
+        "An interactive web application for visualizing sorting, pathfinding, and graph traversal algorithms in real time with step-by-step execution controls.",
+      tech: ["Python", "TensorFlow", "Flask"],
+      liveUrl: "https://algoviz-xkgtezddvb3m8nxjcqbwep.streamlit.app/", 
+      repoUrl: "https://github.com/rchowd9/AlgoViz", 
+    },
   ];    
 
   const [query, setQuery] = useState("");
