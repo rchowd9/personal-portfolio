@@ -27,6 +27,7 @@ import {
   SiXampp,
   SiRailway,
   SiVercel,
+  SiNetlify,
   SiRedis,
   SiSublimetext,
   SiBootstrap,
