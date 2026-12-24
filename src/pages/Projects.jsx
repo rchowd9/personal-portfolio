@@ -111,7 +111,7 @@ export default function Projects() {
       description:
         "An interactive web application for visualizing sorting, pathfinding, and graph traversal algorithms in real time with step-by-step execution controls.",
       tech: ["TypeScript", "Node.js"],
-      liveUrl: "https://algoviz-xkgtezddvb3m8nxjcqbwep.streamlit.app/", 
+      liveUrl: "https://chunklock.netlify.app/", 
       repoUrl: "https://github.com/rchowd9/ChunckLock", 
     },
   ];    
