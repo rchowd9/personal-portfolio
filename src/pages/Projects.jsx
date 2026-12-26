@@ -109,7 +109,7 @@ export default function Projects() {
     {
       title: "ChunkLock",
       description:
-        "An interactive web application for visualizing sorting, pathfinding, and graph traversal algorithms in real time with step-by-step execution controls.",
+        "A TypeScript and Node.js web application for chunking, locking, and managing data blocks through a browser-based workflow.",
       tech: ["TypeScript", "Node.js"],
       liveUrl: "https://chunklock.netlify.app/", 
       repoUrl: "https://github.com/rchowd9/ChunckLock", 
