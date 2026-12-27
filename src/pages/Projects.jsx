@@ -119,9 +119,9 @@ export default function Projects() {
       title: "Merivale",
       description:
         "A TypeScript and Node.js web application for chunking, locking, and managing data blocks through a browser-based workflow.",
-      tech: ["PHP", "CSS"],
+      tech: ["PHP", "CSS","JavaScript"],
       liveUrl: "https://chunklock.netlify.app/", 
-      repoUrl: "https://github.com/rchowd9/ChunckLock", 
+      repoUrl: "https://github.com/rchowd9/Merivale-University-Management", 
     },
   ];    
 
