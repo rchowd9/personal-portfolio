@@ -114,6 +114,15 @@ export default function Projects() {
       liveUrl: "https://chunklock.netlify.app/", 
       repoUrl: "https://github.com/rchowd9/ChunckLock", 
     },
+
+    {
+      title: "Merivale",
+      description:
+        "A TypeScript and Node.js web application for chunking, locking, and managing data blocks through a browser-based workflow.",
+      tech: ["PHP", "CSS"],
+      liveUrl: "https://chunklock.netlify.app/", 
+      repoUrl: "https://github.com/rchowd9/ChunckLock", 
+    },
   ];    
 
   const [query, setQuery] = useState("");
