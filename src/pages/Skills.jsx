@@ -22,7 +22,6 @@ import {
   SiGit,
   SiDocker,
   SiEclipseide,
-  SiIntellijidea,
   SiPycharm,
   SiXampp,
   SiRailway,
@@ -132,7 +131,6 @@ const skillCategories = [
     skills: [
       { name: "VS Code", icon: <VscVscode color="#007acc" /> },
       { name: "Sublime Text", icon: <SiSublimetext color="#ff9800" /> },
-      { name: "IntelliJ IDEA", icon: <SiIntellijidea color="#fe315d" /> },
       { name: "PyCharm", icon: <SiPycharm color="#21d789" /> },
       { name: "Eclipse", icon: <SiEclipseide color="#2c2255" /> },
       { name: "Jupyter Notebook", icon: <SiJupyter color="#f37626" /> },
