@@ -9,7 +9,6 @@ import {
   SiHtml5,
   SiCss,
   SiPhp,
-  SiGo,
   SiReact,
   SiNodedotjs,
   SiSpringboot,
@@ -24,7 +23,6 @@ import {
   SiEclipseide,
   SiPycharm,
   SiXampp,
-  SiRailway,
   SiVercel,
   SiNetlify,
   SiRedis,
@@ -34,13 +32,13 @@ import {
   SiJupyter,
   SiAnaconda,
   SiGithubactions,
-  SiOpenjdk,
   SiVuedotjs,
   SiVite,
   SiStreamlit,
   SiTensorflow,
   SiFlask,
   SiDjango,
+  
 
 } from "react-icons/si";
 
@@ -78,7 +76,7 @@ const skillCategories = [
       { name: "HTML", icon: <SiHtml5 color="#e34f26" /> },
       { name: "CSS", icon: <SiCss color="#2965f1" /> },
       { name: "PHP", icon: <SiPhp color="#777bb4" /> },
-      { name: "Go", icon: <SiGo color="#00add8" /> },
+      { name: "SQL", icon: <FaDatabase color="#336791" /> },
     ],
   },
   {
@@ -92,7 +90,6 @@ const skillCategories = [
       { name: "Node.js", icon: <SiNodedotjs color="#339933" /> },
       { name: "Spring Boot", icon: <SiSpringboot color="#6db33f" /> },
       { name: "Express.js", icon: <SiExpress color="#e5e7eb" /> },
-      { name: "FXML / JavaFX", icon: <FaCode color="#e76f51" /> },
       { name: "Bootstrap", icon: <SiBootstrap color="#712cf9" /> },
       { name: "Tailwind CSS", icon: <SiTailwindcss color="#06b6d4" /> },
       { name: "TensorFlow", icon: <SiTensorflow color="#FF6F00" /> },
