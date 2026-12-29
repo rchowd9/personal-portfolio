@@ -15,9 +15,7 @@ import {
   SiExpress,
   SiTailwindcss,
   SiMysql,
-  SiMongodb,
   SiSupabase,
-  SiGooglecloud,
   SiGit,
   SiDocker,
   SiEclipseide,
@@ -52,10 +50,8 @@ import {
   FaServer,
   FaDatabase,
   FaTools,
-  FaAws,
   FaJava,
   FaCloud,
-  FaMicrosoft,
   FaLaptopCode,
   FaHashtag,
   FaTable,
@@ -104,11 +100,7 @@ const skillCategories = [
     skills: [
       { name: "Redis", icon: <SiRedis color="#dc382d" /> },
       { name: "MySQL", icon: <SiMysql color="#4479a1" /> },
-      { name: "MongoDB", icon: <SiMongodb color="#47a248" /> },
       { name: "Supabase", icon: <SiSupabase color="#3ecf8e" /> },
-      { name: "AWS", icon: <FaAws color="#ff9900" /> },
-      { name: "Google Cloud", icon: <SiGooglecloud color="#4285f4" /> },
-      { name: "Microsoft Azure", icon: <FaMicrosoft color="#0089d6" /> }
     ],
   },
   {
