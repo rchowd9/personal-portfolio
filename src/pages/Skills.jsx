@@ -54,7 +54,6 @@ import {
   FaLaptopCode,
   FaHashtag,
   FaTable,
-  FaPaintBrush,
 } from "react-icons/fa";
 
 const skillCategories = [
