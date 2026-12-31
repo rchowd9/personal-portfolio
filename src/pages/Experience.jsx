@@ -7,7 +7,7 @@ export default function Experience() {
     {
       company: "SupplyBistro",
       role: "Software Testing Intern",
-      duration: "Oct 2026 - Present",
+      duration: "Oct 2026 - Dec 2026",
       location: "Hicksville, NY",
       achievements: [
         "Turn user stories and acceptance criteria into repeatable test cases; run functional, exploratory, and regression checks across live SaaS and B2B flows.",
