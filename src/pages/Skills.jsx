@@ -14,6 +14,7 @@ import {
   SiExpress,
   SiTailwindcss,
   SiMysql,
+  SiPostgresql,
   SiSupabase,
   SiGit,
   SiDocker,
