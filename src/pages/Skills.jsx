@@ -97,6 +97,7 @@ const skillCategories = [
     skills: [
       { name: "Redis", icon: <SiRedis color="#dc382d" /> },
       { name: "MySQL", icon: <SiMysql color="#4479a1" /> },
+      { name: "PostgreSQL", icon: <SiPostgresql color="#4169E1" /> },
       { name: "Supabase", icon: <SiSupabase color="#3ecf8e" /> },
     ],
   },
